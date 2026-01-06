@@ -1,0 +1,11 @@
+<RCC>
+  <qresource prefix="icon">
+    <file>icons/database-149760_1920.png</file>
+    <file>icons/big-data-9285393_1280.jpg</file>
+    <file>icons/database-4941338_1280.png</file>
+    <file>icons/database-48.ico</file>
+    <file>icons/edit-11-48.ico</file>
+    <file>icons/folder-4-48.ico</file>
+    <file>icons/search-3-48.ico</file>
+  </qresource>
+</RCC>
